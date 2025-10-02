@@ -199,3 +199,6 @@ ehthumbs.db
 Thumbs.db
 # Angular cache
 frontend/.angular/cache/
+
+# Angular cache
+frontend/.angular/cache/
