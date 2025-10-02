@@ -197,3 +197,5 @@ out/
 .Trashes
 ehthumbs.db
 Thumbs.db
+# Angular cache
+frontend/.angular/cache/
